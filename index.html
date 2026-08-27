@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexora – Prémium Telefontok</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Loading Screen -->
+    <div id="loader">
+        <div class="loader-content">
+            Betöltés<span class="dot">.</span><span class="dot">.</span><span class="dot">.</span>
+        </div>
+    </div>
+
+    <header class="navbar">
+        <div class="logo">
+            <img src="nexora-logo.png" alt="Nexora Logo">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#home">Főoldal</a></li>
+                <li><a href="#about">Rólunk</a></li>
+                <li><a href="#sell">Eladok</a></li>
+                <li><a href="#shop">Vásárlás</a></li>
+                <li><a href="#contact">Kapcsolat</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Pinning container for the entire scroll sequence -->
+        <div id="scroll-sequence">
+            <section class="hero" id="home">
+                <div class="hero-background-text">
+                    <div class="text-stack">
+                        <div class="text-row text-main">
+                            <h1>NEXORA</h1>
+                        </div>
+                        <div class="text-row echo-1" aria-hidden="true"><span>NEXORA</span></div>
+                        <div class="text-row echo-2" aria-hidden="true"><span>NEXORA</span></div>
+                        <div class="text-row echo-3" aria-hidden="true"><span>NEXORA</span></div>
+                        <div class="text-row echo-4" aria-hidden="true"><span>NEXORA</span></div>
+                        <div class="text-row echo-5" aria-hidden="true"><span>NEXORA</span></div>
+                    </div>
+                </div>
+
+                <!-- Hero Descriptions -->
+                <div class="hero-desc left-desc">
+                    PRÉMIUM TELEFONTOKOK<br>VÁSÁRLÁSA ÉS ADÁSVÉTELE
+                </div>
+                <div class="hero-desc right-desc">
+                    ÚJ ÉS HASZNÁLT TOKOK<br>KÖZVETÍTÉSE EGY HELYEN
+                </div>
+                <div class="hero-image" id="hero-iphone">
+                    <img src="iphone-png.png" alt="Nexora Phone Case">
+                </div>
+
+                <!-- Second iPhone (initially off-screen) -->
+                <div class="hero-image iphone-2" id="hero-iphone-2">
+                    <img src="iphone2-png.png" alt="Nexora Phone Case 2">
+                </div>
+
+                <!-- Third iPhone (initially off-screen) -->
+                <div class="hero-image iphone-3" id="hero-iphone-3">
+                    <img src="iphone3-png.png" alt="Nexora Phone Case 3">
+                </div>
+
+                <!-- Fourth iPhone (initially off-screen) -->
+                <div class="hero-image iphone-4" id="hero-iphone-4">
+                    <img src="iphone4-png.png" alt="Nexora Phone Case 4" class="iphone-new">
+                    <img src="iphone4-used-png.png" alt="Nexora Phone Case 4 Used" class="iphone-used">
+                </div>
+
+                <!-- About Main Title (Fixed background/header for the section) -->
+                <h2 class="about-main-title" id="about-title">RÓLUNK</h2>
+
+                <!-- About Section 1 Content (appears on the right) -->
+                <div class="about-content" id="about-section-1">
+                    <h3 class="about-subtitle">VÉDELEM & STÍLUS</h3>
+                    <p>A Nexora a legújabb trendeket ötvözi a prémium minőséggel. Célunk, hogy telefonod ne csak védve
+                        legyen, de stílusos kiegészítőként is funkcionáljon a mindennapokban. Innovatív dizájn, tartós
+                        anyagok, maximális védelem.</p>
+                </div>
+
+                <!-- About Section 2 Content (Left and Right of iPhone 3) -->
+                <div class="about-content-left" id="about-section-2-left">
+                    <h3 class="about-subtitle">INNOVATÍV ANYAGOK</h3>
+                    <p>A tokjaink megalkotásánál a legújabb technológiákat alkalmazzuk. A repülőgépipari minőségű
+                        alumínium használata egyedülálló könnyedséget ad.</p>
+                </div>
+                <div class="about-content-right" id="about-section-2-right">
+                    <h3 class="about-subtitle">MAXIMÁLIS BIZTONSÁG</h3>
+                    <p>Az ütéselnyelő polikarbonát ötvözete garantálja, hogy készüléked a legextrémebb helyzetekben is
+                        teljes biztonságban legyen.</p>
+                </div>
+
+                <!-- About Section 3 Content (appears on the left) -->
+                <div class="about-content-3" id="about-section-3">
+                    <h3 class="about-subtitle">PÁRATLAN STÍLUS</h3>
+                    <p>Az anyaghasználat mellett a megjelenésre is kiemelt figyelmet fordítottunk. A merész színek és az
+                        egyedi vonalvezetés kiemeli a telefonod a tömegből, miközben minden gomb és funkció tökéletesen
+                        hozzáférhető marad.</p>
+                </div>
+
+                <!-- Sell Section Elements -->
+                <h2 class="sell-main-title" id="sell-title">ELADOK</h2>
+                
+                <div class="sell-form-container" id="sell-form">
+                    <h3 class="sell-subtitle">ADD EL MEGUNT TOKOD!</h3>
+                    <form>
+                        <input type="text" placeholder="Készülék típusa (pl. iPhone 14 Pro)" required>
+                        <input type="text" placeholder="Tok állapota (pl. Újszerű, Használt)" required>
+                        <textarea placeholder="Rövid leírás és irányár" rows="3" required></textarea>
+                        <button type="submit" class="btn-primary">Ajánlat küldése</button>
+                    </form>
+                </div>
+
+                <!-- Contact Section Elements -->
+                <!-- Contact Title Stack (Grey) -->
+                <div class="contact-background-text" id="contact-title-stack">
+                    <div class="text-stack">
+                        <div class="contact-text-row text-main">
+                            <h1>KAPCSOLAT</h1>
+                        </div>
+                        <div class="contact-text-row echo-1"><span>KAPCSOLAT</span></div>
+                        <div class="contact-text-row echo-2"><span>KAPCSOLAT</span></div>
+                        <div class="contact-text-row echo-3"><span>KAPCSOLAT</span></div>
+                        <div class="contact-text-row echo-4"><span>KAPCSOLAT</span></div>
+                        <div class="contact-text-row echo-5"><span>KAPCSOLAT</span></div>
+                    </div>
+                </div>
+
+                <!-- Contact Info Left (Social) -->
+                <div class="contact-info contact-info-left" id="contact-info-left">
+                    <h3>KÖVESS MINKET</h3>
+                    <ul>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">TikTok</a></li>
+                        <li><a href="#">Facebook</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info Right (Details) -->
+                <div class="contact-info contact-info-right" id="contact-info-right">
+                    <h3>ELÉRHETŐSÉGEK</h3>
+                    <ul>
+                        <li>hello@nexora.hu</li>
+                        <li>+36 1 234 5678</li>
+                        <li>1052 Budapest, Deák tér 1.</li>
+                    </ul>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- GSAP & ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
