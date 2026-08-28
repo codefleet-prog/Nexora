@@ -120,7 +120,7 @@ nav a:hover::after {
 /* Background Text Stack */
 .hero-background-text {
     position: absolute;
-    top: 50%;
+    top: 42%; /* Moved higher up so it clears the phone better on wide/short screens */
     left: 50%;
     transform: translate(-50%, -50%);
     width: 100vw;
@@ -220,14 +220,14 @@ body.loaded .hero-background-text .echo-5 span { animation: waveEcho 3s ease-in-
 }
 
 .left-desc {
-    top: 68%;
-    left: 8%;
+    top: calc(42% + 14vw); /* Moved further down to clear the echoes */
+    left: 8%; /* Restored to original perfect position */
     text-align: left;
 }
 
 .right-desc {
-    top: 68%;
-    right: 8%;
+    top: calc(42% + 14vw); /* Moved further down to clear the echoes */
+    right: 8%; /* Restored to original perfect position */
     text-align: right;
 }
 
